@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <script
+      src="https://code.jquery.com/jquery-3.3.1.js"
+      integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+      crossorigin="anonymous">
+    </script>
+    <script src="/js/template.js"></script>
+    <script>
+      $(function() {
+        getHeader();
+        getFooter();
+      });
+    </script>
+
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <title>
+      PLOrk with Matmos, Sō Percusion, and Riley Lee
+    </title>
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/tachyons.css">
+
+    <!-- stylesheet linking for playlist -->
+    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="/css/playlist.css">
+
+    <style type="text/css">
+    .vid-item {
+      width: 14.28%;
+      height: 14.28%;
+    }
+    </style>
+
+
+  </head>
+  <body class="bg-black-5 black-70 pa4 sans-serif">
+  
+  <div id="site-header"></div>
+
+    <h1 class="ml2 mt0 mb4 f-headline-l">PLOrk with Matmos, Sō Percusion, and Riley Lee</h1>
+
+    <div class="vid-list-container">
+      <div class ="vid-list">
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/Vib5uhr7zoM?si=tK6YhUQWfV4zzVgV'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/Vib5uhr7zoM/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Autopoetics I by Ted Coffey
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/7eWlmf8J4U0?si=nOSJJPr4bq9fKVeY'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/7eWlmf8J4U0/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Blinky by Rebecca Fiebrink, featuring Riley Lee
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/kVKPzQUvBwU?si=EY1cZUe0-re75inM'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/kVKPzQUvBwU/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Kindness by Tom Lieber
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/eyLWrP8Bmog?si=-iixSK68fzUiqiZb'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/eyLWrP8Bmog/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Ganzfeld in Orange and Black by Matmos
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/1Fu13apCMtk?si=youxqNyKNt34gaIM'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/1Fu13apCMtk/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Bells and Whistles by Michael Early, featuring Riley Lee
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/nkzGgs1JjH8?si=yOKK4mIHwPZJMQUC'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/nkzGgs1JjH8/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+             Beepsh & Boomdinger
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/sO-GrbNNNzk?si=eRcKopdWp2g6apZq'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/sO-GrbNNNzk/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Ceramic Song by Jason Treuting
+           </div>
+        </div>
+        
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/2mibRFieMrw?si=rXlFQekkY6z1G8N8'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/2mibRFieMrw/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Inlayers by Michael Hammond
+           </div>
+        </div>
+        
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/I5xwz3Q8V2s?si=76IuK_kM1GwxWAfR'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/I5xwz3Q8V2s/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Supreme Balloon by Matmos
+           </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="vid-container">
+      <iframe id="vid_frame" width="100%" height="700vw" src="https://www.youtube.com/embed/Vib5uhr7zoM?si=tK6YhUQWfV4zzVgV" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+    
+    <br><br><h1 class="">PLOrk with Matmos, Sō Percusion, and Riley Lee</h1>
+
+    <dl class="lh-title f4 pa4 mt0">
+    <dt class="b">Directors</dt>
+    <dd class="ml0">Dan Trueman and Perry Cook</dd>
+    <dt class="b mt2">Associate Director</dt>
+    <dd class="ml0">Scott Smallwood</dd>
+    <dt class="b mt2">Assistant Directors</dt>
+    <dd class="ml0">Michael Early and Rebecca Fiebrink</dd>
+    <dt class="b mt2">Visiting Director</dt>
+    <br>
+    <dt class="f4 b">Ensemble</dt>
+    <dd class="ml0 f4">
+        Thomas Abend | Justin Alderis | Theo Beers | Alex Bourque | Cameron Britt | Mark Cerqueira | Kevin Chou | Adam Fox | Sean Friar | Julianne Grasso | Andrew Gross | Brittany Haas | Michael Hammond | Timothy Keeler | Steven Kim | Adrian Kwok | Kevin Laskey | Thomas Lieber | Sean Murphy | Jascha Narveson | Niklas Peters | Theodor Popov | Ross Silverman | Andrew Weintraub | Raymond Weitekamp | Alice Zhang    </dd>
+    </dl>
+
+    <!-- Autopoetics I -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Autopoetics I</dt>
+      <dd class="ml0">by Ted Coffey</dd>
+      <br>
+      <dd class="ml3 i">
+        The title, literally ‘self-making’, refers not over-strictly to the strict definition by Chilean biologists Humberto Maturana and Francisco Varela, as well as to an adapted use offered by German sociologist Niklas Luhmann. In the initial version of the piece, the ensemble worked together to form and perpetually reform a sole, shared sequence of sound events. Every member of PLOrk could create, modify, delete, or change the order of these events at any time, and determine how the sequence was traversed. Result: a gross, notably unsatisfying species of chaos. The next version proceeded from my [flawed] perception that the problem was too much activity on the part of the players. Thus players were invited [‘compelled’], during the course of the piece, to vote on a variety of things all of which limited their capacity to act. It turns out this is not an enjoyable application of democracy. The next version multiplied the number of available sequences to four and introduced simultaneous streams, that is, the possibility of sounding more than one sequence at a time, counterpoint. Allowing a little tweaking that’s, happily, where we are now. Among the more important of these tweaks: (1) groups of three players address themselves steadfastly [if I may participate in reclaiming that excellent word for humans] to a particular sequence for the duration of the piece; (2) about half of the ensemble is involved in another process all together—that of providing a dynamic textural ground. With more attentive design of constraints, with refinement of the environment or medium in which the autopoietic machine lives, that machine’s speech has assumed a more specific character. Still, the piece is an ‘open work’, and probably more devoted to its system—or poetics—than to its musical success. To hedge against that often annoying situation, some of its materials are somewhat lovely. And no doubt the process in general may afford some stellar moments—originating from choices made by the players. Where there are moments it doesn’t sound good and so isn’t good, the fault is definitely mine. It is a great and rare treat to work with PLOrk, a completely unique medium that forces completely unique considerations. Many, deeply sincere thanks to the players, directors and especially Dan for patient guidance and support.
+      </dd>
+    </dl>
+
+    <!-- Blinky -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Blinky</dt>
+      <dd class="ml0">by Rebecca Fiebrink, featuring Riley Lee, shakuhachi</dd>
+      <br>
+      <dd class="ml3 i">
+        The musical: Air, light, sound, movement. Computer music can be beautiful (we hope).<br><br>The technical: The shakuhachi player creates sound with breath, setting the air column of the instrument in vibration. The laptop players create sound with light, which is captured by the computers’ built-in webcams and then analyzed by a pattern recognition algorithm.
+      </dd>
+    </dl>
+    
+    <!-- Kindness -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Kindness</dt>
+      <dd class="ml0">by Tom Lieber</dd>
+      <br>
+      <dd class="ml3 i">
+        When performers are given a simple instrument and can see what everyone else is playing, beautiful harmony is a piece of cake.
+      </dd>
+    </dl>
+
+    <!-- Ganzfeld in Orange and Black -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Ganzfeld in Orange and Black</dt>
+      <dd class="ml0">by Matmos</dd>
+      <dd class="ml0">featuring laptop instruments created by PLOrk members</dd>
+      <br>
+      <dd class="ml3 i">
+        Over the past two years, we have been re-enacting a famous parapsychological experiment known as the “Ganzfeld” experiment, which is designed to supposedly provide a scientifically verifiable way to test subjects for ESP. In order to induce a simple state of sensory deprivation, our test subjects are isolated in a dark room, resting on a mattress, listening to white noise on headphones placed over their ears and wearing halved ping-pong balls over their eyes, with a soft red light shining in their faces. At a set signal, they are asked to “open their minds” and try to receive a psychic signal that I attempt to send from my mind into their mind. I try to transmit a “musical idea” entirely with my mind and the test subject is asked to describe any sounds they “hear” in their minds, and to describe any objects or actions or events that they seem to see or hear. In Ganzfeld in Orange and Black, the results of these re-enactments are used as the raw material from which to create music collectively. Transcripts of the images and actions that emerged during the psychic transmissions are divided into three categories: sound making objects, timbral/textural ideas, and formal musical ideas. These lists were presented to the members of PLOrk, and each member was asked to construct a series of “sonic events” that would realize the images, sounds and ideas generated during the psychic experiments. Participants were encouraged to treat the lists as modular and re-combine and fuse various components: to map a timbral idea onto an object, or express a musical idea and a timbral idea simultaneously. For this performance, we will use a Ganzfeld session videotaped at St. John’s College, Oxford as a graphic score and “lead vocal”, and in concert with this pre-recorded participant I will conduct the members of PLOrk. The goal is to create a real-time form of musique concrete, a spontaneous assemblage out of their collective responses to the transcripts of psychic phenomena.
+      </dd>
+    </dl>
+
+    <!-- Bells and Whistles -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Bells and Whistles</dt>
+      <dd class="ml0">by Michael Early</dd>
+      <dd class="ml0">featuring featuring Riley Lee, shakuhachi</dd>
+      <br>
+      <dd class="ml3 i">
+        The exciting thing about making music for PLOrk has been the lack of established tradition and the new possibilities that it allows; and the most terrifying thing about making music for PLOrk has been the lack of established tradition and the new possibilities that it allows ... I’m used to making music with instruments that have an established mechanical connection between the physicality of the instrument and the sound produced. With laptops, we can make this association almost anything we want – so the big challenge for me has been trying to find fun and interesting ways to engage the players with the sounds coming out of their laptop instruments – in the same way we take pleasure in striking a bell, or blowing a whistle. I would also like to thank Riley Lee for lending his prodigious musical sensitivity, skill, and discipline to complement the laptops’ bells and whistles.
+      </dd>
+    </dl>
+
+    <!-- Beepsh -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Beepsh</dt>
+      <dd class="ml0">by Jascha Narveson</dd>
+      <br>
+      <dd class="ml3 i">
+        This piece turns the entire orchestra into a giant step-sequencer, with melody and rhythm being sent around the group endlessly in two separate streams. If you’re a player in this piece, you spend most of your time waiting for the sequences to get back around to you, giving you a space to step back and think about how you’d like to compose your next melodic or rhythmic unit. This strategy seems to make good use of the laptop orchestra as a configuration, since it’s designed to allow for the inherently slow reaction times of the traditional keyboard+trackpad interface.
+      </dd>
+    </dl>
+
+    <!-- Boomdinger -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Boomdinger</dt>
+      <dd class="ml0">by N. Cameron Britt & Sean Friar</dd>
+      <br>
+      <dd class="ml3 i">
+        “What began as a piano improvisation has been transformed into a multimedia experience.”
+      </dd>
+    </dl>
+
+    <!-- Ceramic Song -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Ceramic Song</dt>
+      <dd class="ml0">by Jason Treuting</dd>
+      <dd class="ml0">featuring laptop instruments created by Dan Trueman</dd>
+      <br>
+      <dd class="ml3 i">
+        Ceramic Song was written as a jumping off point for a recording session So and Matmos had a couple of summers ago. The version you will hear tonight has morphed and grown from that seed with the addition of Dan Trueman and PLOrk. It is an exploration of ceramic sounds, both acoustic and electronic, and comes in 3 connected parts.
+      </dd>
+    </dl>
+
+    <!-- Inlayers -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Inlayers</dt>
+      <dd class="ml0">by Michael Hammond</dd>
+      <br>
+      <dd class="ml3 i">
+        Looping in music has a reputation as a relatively stagnant form of composition. Once a loop is created, it repeats itself ad nauseam. Inlayers uses looping software written as part of my senior thesis that aims to re-imagine the looper as a dynamic and interactive tool, a playground for performance and composition. The title comes from the artisans who meticulously craft pearl inlay patterns on string instruments, much as the members of PLOrk methodically assemble small loop fragments to create layers of sound. More information on my thesis, <a href="http://music.princeton.edu/~hammond/LiLo">here</a>.
+      </dd>
+    </dl>
+
+    <!-- Supreme Balloon -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Supreme Balloon</dt>
+      <dd class="ml0">by Matmos</dd>
+      <dd class="ml0">featuring laptop instruments created by Scott Smallwood</dd>
+      <br>
+      <dd class="ml3 i">
+        Supreme Balloon began as an improvisation for arpeggiating synthesizers and electronic tabla, and quickly grew into an outsize homage to the classic era of late 70s/early 80s “space music” (Vangelis, Cluster, Tangerine Dream.). Our goal was to replicate the LP side length and gradually additive structure of this bygone era in electronic music.<br><br>Loosely speaking, such works are shaped like the psychoactive trips they were originally meant to accompany: music that comes on, peaks, and then slowly comes down. The goal is to explore synthetic texture and, in hearing only gradually dissolving and reforming versions of the “same” idea, to enter a hypnotic state. We are grateful for the opportunity to transform this work, which we have toured and played extensively as a duo, into an entirely different collective form for this concert. This new transformation was made possible thanks to the programming of Dan Trueman, Perry Cook and Scott Smallwood, and the larger PLOrk family. The video is by M. C. Schmidt.
+      </dd>
+    </dl>
+
+    <div id="site-footer"></div>
+
+    <!-- JS FOR SCROLLING THE ROW OF THUMBNAILS -->
+    <script>
+      $(document).ready(function () {
+        $(".arrow-right").bind("click", function (event) {
+            event.preventDefault();
+            $(".vid-list-container").stop().animate({
+                scrollLeft: "+=336"
+            }, 750);
+        });
+        $(".arrow-left").bind("click", function (event) {
+            event.preventDefault();
+            $(".vid-list-container").stop().animate({
+                scrollLeft: "-=336"
+            }, 750);
+        });
+    });
+    </script>
+
+    
+  </body>
+</html>
