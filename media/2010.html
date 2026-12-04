@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <script
+      src="https://code.jquery.com/jquery-3.3.1.js"
+      integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+      crossorigin="anonymous">
+    </script>
+    <script src="/js/template.js"></script>
+    <script>
+      $(function() {
+        getHeader();
+        getFooter();
+      });
+    </script>
+
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <title>
+      PLOrk - 2010 - Annual Performance
+    </title>
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/tachyons.css">
+
+    <!-- stylesheet linking for playlist -->
+    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="/css/playlist.css">
+
+    <style type="text/css">
+    .vid-item {
+      width: 14.28%;
+      height: 14.28%;
+    }
+    </style>
+
+
+  </head>
+  <body class="bg-black-5 black-70 pa4 sans-serif">
+  
+  <div id="site-header"></div>
+
+    <h1 class="ml2 mt0 mb4 f-headline-l">PLOrk 2010 Annual Performance</h1>
+
+    <div class="vid-list-container">
+      <div class ="vid-list">
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/sbCUiUbDv-E?si=dK5lZ8GHnPx0gUjG'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/sbCUiUbDv-E/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Clapping Machine Music Variations by Dan Trueman
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/bEcRLm4SJxk?si=OekR4yCcAfu4WwwC'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/bEcRLm4SJxk/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            G by Raymond Weitekamp
+          </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/A7ycAgECwZM?si=PVkHNvPIiQeSnJS3'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/A7ycAgECwZM/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Now, Scream by Lainie Fefferman
+          </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/W1v7d7MOzVw?si=5dfnFmmy5MkzU9Ed'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/W1v7d7MOzVw/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            alskdjalskdjalskdj by Konrad Kaczmarek
+          </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/WO9vNaQwOOA?si=MBjFlz8F9HOA3L5L'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/WO9vNaQwOOA/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Middle Passage by Anne Hege
+          </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/Y72i9GS0nFg?si=ZKiIAuTTyIJH_Ima'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/Y72i9GS0nFg/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            LOLC by Akito Van Troyer and Jason Freeman
+          </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/WvAnc0lBsag?si=C_bn8Qcn-BSr364V'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/WvAnc0lBsag/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Melancholy Science by Van Stiefel
+          </div>
+        </div>
+        
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/US1_d_o97Yg?si=3wWw_7kH2gzzAlb6'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/US1_d_o97Yg/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            Äntligen by N. Cameron Britt, featuring Anders Åstrand
+          </div>
+        </div>        
+
+      </div>
+    </div>
+    <div class="vid-container">
+      <iframe id="vid_frame" width="100%" height="700vw" src="https://www.youtube.com/embed/sbCUiUbDv-E?si=dK5lZ8GHnPx0gUjG" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+        <!-- LEFT AND RIGHT ARROWS -->
+    <!-- 
+    <div class="arrows">
+      <div class="arrow-left"><i class="fa fa-chevron-left fa-lg"></i></div>
+      <div class="arrow-right"><i class="fa fa-chevron-right fa-lg"></i></div>
+    </div>
+    
+    <script type="text/javascript">
+      $(document).ready(function () {
+        $(".arrow-right").bind("click", function (event) {
+            event.preventDefault();
+            $(".vid-list-container").stop().animate({
+                scrollLeft: "+=336"
+            }, 750);
+        });
+        $(".arrow-left").bind("click", function (event) {
+            event.preventDefault();
+            $(".vid-list-container").stop().animate({
+                scrollLeft: "-=336"
+            }, 750);
+        });
+    });
+    </script>
+    -->
+    
+    <br><br><h1 class="">PLOrk 2010 Annual Performance</h1>
+
+    <dl class="lh-title f4 pa4 mt0">
+    <dt class="b">Director</dt>
+    <dd class="ml0">Dan Trueman</dd>
+    <dt class="b mt2">Associate Director</dt>
+    <dd class="ml0">Jeffrey Snyder</dd>
+    <dt class="b mt2">Assistant Directors</dt>
+    <dd class="ml0">Cameron Britt and Rebecca Fiebrink</dd>
+    <dt class="b mt2">Visiting Director</dt>
+    <dd class="ml0">Daniel Iglesia</dd>
+    <br>
+    <dt class="f4 b">Ensemble</dt>
+    <dd class="ml0 f4">
+        Thomas Abend | Atrish Bagchi | Hannah Barudin | Mark Cerqueira | Julie Chang | Flannery Cunningham | Nick DiBerardino | Nick Donald | Dana Eitches | Mary Fan | Eden Full | Matthew Goff | Julianne Grasso | Andrew Gross | Gabe Greenwood | Mark Grobaker | Dave Holtz | Chris Jacoby | Tom Ledford | Andrew Li | Hayk Martirosyan | Edward Matteo | Sean Murphy | Emi Nakamura | Rebecca Pottenger | Yujie Song | Peter Toshev | Aaron Trippe | Mia Tsui | Andrew Weintraub | Raymond Weitekamp
+    </dd>
+    </dl>
+
+    <!-- Clapping Machine Music Variations -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Clapping Machine Music Variations</dt>
+      <dd class="ml0">by Dan Trueman</dd>
+      <br>
+      <dd class="ml3 i">
+        At the core of Clapping Machine Music Variations is a pair of laptop-based Drum Machinists. Surrounding this duo is an assortment of other instruments, some clearly defined laptop-based instruments, others more variable and traditional in type. CMMV takes specific inspiration from works by Steve Reich, Györgi Ligeti and Björk. In particular, the drum-machine algorithm was initially designed to mimic certain rhythmic processes in the Ligeti Études pour Piano, processes which also coincidentally generate the rhythmic pattern for Reich's Clapping Music (this should come as no surprise, as both composers were deeply influenced by traditional African rhythms); this algorithm is then used to generate variations on the original Clapping Music pattern, variations that are explored over the course of CMMV. More generally inspiring are pieces like Riley's In C,and Andriessen's Worker's Union, where some things are specified, other things are not, and anyone can join the party.
+      </dd>
+    </dl>
+
+    <!-- G -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">G</dt>
+      <dd class="ml0">by Raymond Weitekamp</dd>
+      <br>
+      <dd class="ml3 i">
+        G is an experiment in on-the-fly gestural machine learning, which utilizes Rebecca Fiebrink's 'Wekinator' to translate motion into music. The performers first train their laptops to distinguish between different hitting gestures of their choosing. This learning system is then employed as an individualized controller for the duration of the piece, classifying the laptop's physical state into different sonic events.
+      </dd>
+    </dl>
+    
+    <!-- Now, Scream -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Now, Scream</dt>
+      <dd class="ml0">by Lainie Fefferman</dd>
+      <br>
+      <dd class="ml3 i">
+        Imagine if PLOrk went camping...
+      </dd>
+    </dl>
+
+    <!-- alskdjalskdjalskdj -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">alskdjalskdjalskdj</dt>
+      <dd class="ml0">by Konrad Kaczmarek</dd>
+      <br>
+      <dd class="ml3 i">
+        With each performer synced to a common tempo, I wanted to allow the orchestra to build up at first simple rhythms and then ultimately denser textures by adding individual pulses one note at a time. Players choose their own scale degree, rhythmic duration, and then most importantly they place these notes anywhere they choose within the overall beat. The results vary from elegantly hocketed melodies to asymmetric lopsided pulses, and everything in between. Although it is an improvised piece, with the players carefully crafting their parts in real time in response to the sound of the ensemble as a whole, the conductor does have a certain degree to control, such as re-syncing individual players, sending cues suggesting how to create individual pulses, and setting the overall tonality and tempo.
+      </dd>
+    </dl>
+
+    <!-- Middle Passage -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Middle Passage</dt>
+      <dd class="ml0">by Anne Hege</dd>
+      <br>
+      <dd class="ml3 i">
+        This piece was influenced by the book Divine Horsemen: The Living Gods of Haiti by Maya Deren and specifically by the ritual of reclamation. "The gros-bon-ange [soul of a person], as the repository of a man's history, his form and his force, the final resultant of his ability, intelligence and experience, is a precious accumulation. If, after his death, his descendants were able to provide this disembodied soul with some other means of manifestation to substitute for the flesh which perished, they could salvage this valuable legacy. One of the major Voudoun rituals is the ceremony of retirer d'en bas de l'eau, the reclamation of the soul of the deceased from the waters of the abyss, the world of les Invisibles [described as a vast body of water]." p. 27
+      </dd>
+    </dl>
+
+    <!-- LOLC -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">LOLC</dt>
+      <dd class="ml0">by Akito Van Troyer and Jason Freeman</dd>
+      <br>
+      <dd class="ml3 i">
+        In LOLC, the musicians in the laptop orchestra use a live-coding language, developed specifically for this piece, to create and share rhythmic motives based on a collection of recorded sounds. The language encourages musicians to share their code with each other, developing an improvisational conversation over time as material is looped, borrowed, and transformed. LOLC is supported by a grant from the National Science Foundation as part of a larger research project on musical improvisation in performance and education (NSF CreativeIT #0855758). Special thanks to Jeff Snyder, Dan Trueman, and PLOrk for all of their work in putting this performance together.
+      </dd>
+    </dl>
+
+    <!-- Melancholy Science -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Melancholy Science</dt>
+      <dd class="ml0">by Van Stiefel</dd>
+      <br>
+      <dd class="ml3 i">
+        Melancholy Science explores representations of control and freedom given a soloist-orchestra model in which an improvising soloist can turn "off" or "on" a certain control over the voice of a group as well as a virtual version of itself (since the soloist also controls a laptop). The group, nevertheless, through its sheer number and sonic presence remains the determining factor terms of the overall context--it remains something like a chorus judging the actions of a flawed hero.
+      </dd>
+    </dl>
+
+    <!-- Äntligen -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Äntligen</dt>
+      <dd class="ml0">by N. Cameron Britt</dd>
+      <dd class="ml0">featuring Anders Åstrand, vibraphone</dd>
+      <br>
+      <dd class="ml3 i">
+        Äntligen is conceived both as a vehicle to showcase the talents of Swedish vibraphone virtuoso Anders Åstrand and as a framework to engage the laptop performers' musicality. The laptop instruments respond to and augment the acoustic sounds created by the laptop performers providing a sonic environment for Åstrand's improvised solo part. The form of the piece is fairly loose, giving the soloist and laptop ensemble time and space to explore the various textures at their own pace. I'm very excited to be collaborating with my dear friend and mentor Anders Åstrand again on this project. I'm equally excited that the PLOrkers have this opportunity to work with him. The title of the piece means "at last" in Swedish.
+      </dd>
+    </dl>
+
+    <div id="site-footer"></div>
+
+    <!-- JS FOR SCROLLING THE ROW OF THUMBNAILS -->
+    <script>
+      $(document).ready(function () {
+        $(".arrow-right").bind("click", function (event) {
+            event.preventDefault();
+            $(".vid-list-container").stop().animate({
+                scrollLeft: "+=336"
+            }, 750);
+        });
+        $(".arrow-left").bind("click", function (event) {
+            event.preventDefault();
+            $(".vid-list-container").stop().animate({
+                scrollLeft: "-=336"
+            }, 750);
+        });
+    });
+    </script>
+
+    
+  </body>
+</html>
