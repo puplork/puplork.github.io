@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <script
+      src="https://code.jquery.com/jquery-3.3.1.js"
+      integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+      crossorigin="anonymous">
+    </script>
+    <script src="/js/template.js"></script>
+    <script>
+      $(function() {
+        getHeader();
+        getFooter();
+      });
+    </script>
+
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <title>
+      PLOrk at the Ear to Earth Festival
+    </title>
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/tachyons.css">
+
+    <!-- stylesheet linking for playlist -->
+    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="/css/playlist.css">
+
+    <style type="text/css">
+    .vid-item {
+      width: 14.28%;
+      height: 14.28%;
+    }
+    </style>
+
+
+  </head>
+  <body class="bg-black-5 black-70 pa4 sans-serif">
+  
+  <div id="site-header"></div>
+
+    <h1 class="ml2 mt0 mb4 f-headline-l">PLOrk at the Ear to Earth Festival</h1>
+
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Natural Sounds and Imagined Places</dt>
+      <br>
+      <dd class="ml3 i">
+        For the "Ear to the Earth" Festival, PLOrk has prepared a special set of sounds and musical works that explore our environments - both real and imagined, human and natural. These pieces do not aim to convey a single idea or message, but simply to evoke and to immerse the listener in familiar as well as alternate sonic surroundings. Special thanks to Jen Stock and Aleksei Stevens for making this happen!      
+    </dd>
+    </dl>
+    
+    <dl class="lh-title f4 pa4 mt0">
+        <dt class="b">Directors</dt>
+        <dd class="ml0">Perry Cook and Ge Wang</dd>
+        <dt class="b">Students</dt>
+        <dd class="ml0">
+            Alan Tormey | Ananya Misra | Andrea Mazzariello | Anne Hege | Ge Wang | John Fontein | Laurie Hollander | MR Daniel | Michael Hammond | Perry R. Cook | Rebecca Fiebrink | Scott Elmegreen | Spencer Salazar
+        </dd>
+    </dl>
+
+    <!-- Take it for Granite -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Take it for Granite</dt>
+      <dd class="ml0">by Perry Cook</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/oct06/granite.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This sonic landscape was mined from recordings of stone sculptor Jonathan Shor's working of a large piece of granite. I recorded him drilling, placing shims, tapping the shims, and the wonderful sound of millions of years of energy being released as the stones split. The PLOrk players manipulate these sounds via a <a href="https://chuck.cs.princeton.edu/">ChucK</a> program that allows them to change proporties of the sounds. Eventually, a rhythmic pattern emerges (the striking) wherein the individual PLOrk players control both texture and synchronization.
+      </dd>
+    </dl>
+
+    <!-- ... to shining sea -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">... to shining sea</dt>
+      <dd class="ml0">by Alan Tormey</dd>
+      <dd class="ml0">performed by Alan Tormey and Anne Hege</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/oct06/shining.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This duet is an excerpt of a larger work-in-progress that will focus on the aural and mental imagery of the United States. Oceans are the true borders, dividing the new world from the old, the west from the east. They tell the stories of Plymouth Rock and Jamestown. They invoke manifest destiny.      
+    </dd>
+    </dl>
+
+    <!-- a breeze brings... -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">a breeze brings...</dt>
+      <dd class="ml0">by Scott Smallwood</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/oct06/breeze.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This "prelude" came about as a result of several mornings of hacking in <a href="https://chuck.cs.princeton.edu/">ChucK</a> (a Princeton-developed computer music programming language developed by Ge Wang). As I listened to the wind chimes outside my door, I began to realize that they were influencing the intuitive process of my experimentations. Before long I had created some algorithmic instruments that sounded rather nice together. This piece grows slowly out of the acoustic soundscape of the space, and then slowly subsides back into it, like a very slow breeze.      
+    </dd>
+    </dl>
+
+    <!-- Cirrus Pattern -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Cirrus Pattern</dt>
+      <dd class="ml0">by Spencer Salazar</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/oct06/cirrus.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This piece combines a few popular synthesis techniques and a simple chord progression to lazily meander through skies. The software used to perform this piece introduces a large degree of randomness in the development of textures and rhythms, gradually producing an amorphous harmonic mass. Performers augment this process by providing further timing variations and freely adjusting specific synthesis parameters. Finally, a conductor directs the musical and physical flow of the piece over a wireless network, cueing movement between different textures and movement of the sound around the stage.
+      </dd>
+    </dl>
+
+    <!-- Crystalis -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Crystalis</dt>
+      <dd class="ml0">by Ge Wang</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/oct06/crystalis.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This is a sonic rumination of crystal caves in the clouds, where the only sounds are those of the wind and the resonances of the crystals. It uses two simple instruments called the crystalis and wind-o-lin. These instruments make use of the laptop keyboard (which controls pitch and resonance) and the trackpad (which the players "bow" in various patterns to generate sound). See instrument <a href="ref-crystalis.pdf">instructions</a> (pdf).
+      </dd>
+    </dl>
+
+    <div id="site-footer"></div>
+
+  </body>
+</html>
