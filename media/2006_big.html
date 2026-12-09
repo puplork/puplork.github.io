@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <script
+      src="https://code.jquery.com/jquery-3.3.1.js"
+      integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+      crossorigin="anonymous">
+    </script>
+    <script src="/js/template.js"></script>
+    <script>
+      $(function() {
+        getHeader();
+        getFooter();
+      });
+    </script>
+
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <title>
+      PLOrk with Zakir Hussain, Pauline Oliveros, and Sō Percussion
+    </title>
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/tachyons.css">
+
+    <!-- stylesheet linking for playlist -->
+    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="/css/playlist.css">
+
+    <style type="text/css">
+    .vid-item {
+      width: 14.28%;
+      height: 14.28%;
+    }
+    </style>
+
+
+  </head>
+  <body class="bg-black-5 black-70 pa4 sans-serif">
+  
+  <div id="site-header"></div>
+
+    <h1 class="ml2 mt0 mb4 f-headline-l">PLOrk with Zakir Hussain, Pauline Oliveros, and Sō Percussion</h1>
+    
+    <div class="vid-list-container">
+      <div class ="vid-list">
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/IIm-1TNkTUo?si=72_jcsggv4KOa7Rp'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/IIm-1TNkTUo/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            In/Still by Curtis Bahn and Tomie Hahn
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/30WumqNFvqo?si=-Y1HgjMbqRstdKtK'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/30WumqNFvqo/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            More Specific Gamelan Djembe Fusion by Perry Cook and Ge Wang
+           </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="vid-container">
+      <iframe id="vid_frame" width="100%" height="700vw" src="https://www.youtube.com/embed/IIm-1TNkTUo?si=t6SidvNizeUzQvA0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+
+    <br><br><h1 class="">PLOrk In the Round!</h1>
+
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Program Notes</dt>
+    </dl>
+
+    <!-- In/Still -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">In/Still</dt>
+      <dd class="ml0">by Curtis Bahn and Tomie Hahn</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/instill.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        Connected, how do we continue?<br><br>Playful encounters of movement, sound, and gaze<br><br>instill a flow between us.<br><br>Still.      
+      </dd>
+    </dl>
+
+    <!-- Idle Swamp -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Idle Swamp</dt>
+      <dd class="ml0">by Brad Garton</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/swamp.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        When Dan Trueman approached me to write a piece for the Laptop Orchestra, I saw an opportunity to accomplish two things at once (oh, the productivity increase!). The first was to have fun imagining what could be done with this kind of ensemble. I chose as a model one of my favorite listening experiences: sitting on the back porch enjoying the symphony of summer frogs and insects that inhabit central New Jersey.<br><br>The second was to honor one of those 'important people' in my life. Paul Lansky was my teacher during graduate studies at Princeton in the 1980s, and he has been a true mentor ever since. Two years ago Paul celebrated his 60th birthday. Being the astounding procrastinator that I am, it has taken until now for me to produce something to contribute to the festivities. To generate the sounds in the piece, I am using a digital synthesis technique called "LPC"; Paul pioneered the musical use of this technique. In dedicating "Idle Swamp" to Paul, I also figured it gave me free license to ransack his music and steal ideas, especially from his landmark piece "Idle Chatter" -- hence the name of my piece. I hope you enjoy listening as much as I did creating the music, and Happy [belated] Birthday, Paul!    
+    </dd>
+    </dl>
+
+    <!-- Sound Scatter -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Sound Scatter</dt>
+      <dd class="ml0">by Pauline Oliveros, Scott Smallwood, and Seth Cluett</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/scatter.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        In Sound Scatter, Pauline Oliveros performs with her accordion through her system of multiple echoes. These signals are sent throughout the laptop orchestra, where performers capture her sound and further process the signals, grabbing pitches, pieces, rhythms, and sculpting it into a mixture of icy drones and sparkles.
+    </dd>
+    </dl>
+
+    <!-- More Specific Gamelan Djembe Fusion -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">More Specific Gamelan Djembe Fusion</dt>
+      <dd class="ml0">by Spencer Salazar</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/more-specific.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This piece is an experiment in human controlled, but machine synchronized percussion ensemble performance. Various percussive sounds are temporally positioned by PLOrk members, and the piece gradually transitions from tuned bell timbres to drums as the texture and density grows. Actual drums and bells compliment the machine controlled percussion sounds.
+      </dd>
+    </dl>
+
+    <!-- A Guy Walks into a Modal Bar -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">A Guy Walks into a Modal Bar</dt>
+      <dd class="ml0">by Paul Lansky</dd>
+      <br>
+      <dd class="ml0">Movements 1 & 2</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/guywalk1-2.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml0">Movement 3</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/guywalk3.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        "A Guy Walks Into a Modal Bar" is a set of short textural and procedural studies. (The Modal Bar bit refers to the use of Perry Cook's Modal Bar physical model for some of the sounds). At the time of this writing we are working on four movements: Farben Fantasie is based on a famous chord progression; Chris' Chords is based on a chord progression by Chris Douthitt; and Slick Space Odyssey is sci-fi-city. (We may or may not play all of these movements on the concert). We are only using five machines for this piece, because we wouldn't know what to do with ten more...
+      </dd>
+    </dl>
+
+    <!-- On The Floor -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">On The Floor</dt>
+      <dd class="ml0">by Scott Smallwood</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/onthefloor2.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        On the Floor is a piece whose sound is a side-effect of the process of turning the ensemble into a group of individual gamers. The first in a series of pieces to explore gaming and individual representations of similar sounds, this piece recreates the soundscape of a casino. Written entirely in ChucK, each instrument is a virtual slot machine. Each player begins with a certain number of credits, and simply plays the game until he or she is out of money. The program emulates the sound of a slot machine, but after a threshold is reached, the sound world changes, becoming more abstract. So, as players begin to lose money, the soundscape changes from being a specific place to being a sonic abstraction of that space. Strategies exist for staying in the game longer by betting more or less credits. If more credits are bet each round, the odds are slightly less, but the payoff can be much more. The conductor has the ability to monitor the group, and to affect the odds of any specific player. In this way, the conductor may extend or shorten the length of the piece by keeping tabs on players who are winning or losing too much.
+      </dd>
+    </dl>
+
+    <!-- PLahara -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">PLahara</dt>
+      <dd class="ml0">by Dan Trueman</dd>
+      <dd class="ml0">with Zakir Hussain and Sō Percussion</dd>
+      <br>
+      <dd class="ml0">Basic Laraha</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/plahara_tune1.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml0">More Laraha</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/plahara_tune2.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml0">Zakir Hussain and Sō Percussion</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/plahara_ZakirSo.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml0">Rockin' Out</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/apr06/plahara_hot.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        In North-Indian classical music, the lahara is a tune that is repeated over and over again, providing a time framework for percussionists to perform within. The lahara is typically played by a single melody instrument. In PLahara, the tune is introduced by such an instrument (the Norwegian Hardanger fiddle, performed by Dan) and then taken over by the Laptop Orchestra. PLOrk also at times assumes the traditional role of the drone, a role that itself gets swept up unto the lahara. The percussion soloists, rather than all playing "real" percussion instruments, take the virtuosic playing of Ustad Zakir Hussain into their laptops, delaying, filtering and transposing his playing in their own percussive manner. PLahara is an improvisational, open-form piece.
+      </dd>
+    </dl>
+
+    <div id="site-footer"></div>
+
+  </body>
+</html>

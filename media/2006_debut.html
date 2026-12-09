@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <script
+      src="https://code.jquery.com/jquery-3.3.1.js"
+      integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+      crossorigin="anonymous">
+    </script>
+    <script src="/js/template.js"></script>
+    <script>
+      $(function() {
+        getHeader();
+        getFooter();
+      });
+    </script>
+
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <title>
+      PLOrk Debut Concert
+    </title>
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/tachyons.css">
+
+    <!-- stylesheet linking for playlist -->
+    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="/css/playlist.css">
+
+    <style type="text/css">
+    .vid-item {
+      width: 14.28%;
+      height: 14.28%;
+    }
+    </style>
+
+
+  </head>
+  <body class="bg-black-5 black-70 pa4 sans-serif">
+  
+  <div id="site-header"></div>
+
+    <h1 class="ml2 mt0 mb4 f-headline-l">PLOrk Debut Concert</h1>
+    
+    <div class="vid-list-container">
+      <div class ="vid-list">
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/G5EqCf8c79o?si=wPz4lnpI9lM-niq_'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/G5EqCf8c79o/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            The PLOrk Drones by Dan Trueman
+           </div>
+        </div>
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/-T8GyEPKX0A?si=yfxwlYGO4GAgp1Qx'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/-T8GyEPKX0A/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            On The Floor by Scott Smallwood
+           </div>
+        </div>        
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://www.youtube.com/embed/tF1LvezvD7I?si=8lYudk8P-NKXiVUa'">
+          <div class="thumb">
+            <img src="https://img.youtube.com/vi/tF1LvezvD7I/0.jpg" alt="" />
+          </div>
+          <div class="desc">
+            More Specific Gamelan Taiko Fusion by Perry Cook and Ge Wang
+           </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="vid-container">
+      <iframe id="vid_frame" width="100%" height="700vw" src="https://www.youtube.com/embed/IIm-1TNkTUo?si=t6SidvNizeUzQvA0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+
+    <br><br><h1 class="">PLOrk Debut Concert</h1>
+
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Program Notes</dt>
+    </dl>
+
+    <!-- The ABC Song -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">The ABC Song</dt>
+      <!-- <dd class="ml0">by </dd> -->
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/abc.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        PLOrk in kindergarten! Here the plorkers play an instrument where the laptop keyboard "speaks" the names of all the keys when typed. Each player has recorded 5 or so samples of themselves speaking the name of each key ("A", "shift", "return", etc....). When they type a key, one of those samples is randomly chosen for playback. These samples can then be filtered to create pitches, as in this 3-part rendition of the ABC Song.      
+    </dd>
+    </dl>
+
+    <!-- The PLOrk Drones -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">The PLOrk Drones</dt>
+      <dd class="ml0">by Dan Trueman</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/drones.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        Using a pair of accelerometers each, the fifteen players make subtle adjustments to rich (if simple) additive synthesis algorithms in an effort to create Risset-Arpeggio-like patterns. The effort fails, given the phase-rich nature of the laptop orchestra’s distributed omnidirectional sound sources, but something else arises. A conductor gently guides the performance via text messages and other networked controls.    
+    </dd>
+    </dl>
+
+    <!-- Conflict -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Conflict: or How I Learned to Stop Worrying and Love the Parse Error</dt>
+      <dd class="ml0">by Brandon "B. Lowd" Lowden</dd>
+      <dd class="ml0">Charlie "Redmond Is Actually My Middle Name" Sneath</dd>
+      <dd class="ml0">Michael "I Swear to You I Set My Alarm" Hammond</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/conflict.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This piece ponders the human attitude toward war in two distinct themes. The first, representing human determination, begins as the manifestation of the misguided concept of righteous warfare. As the battle rages on, it is replaced by quiet, possibly despondent, acceptance represented by the second theme, as the sounds of the battleground rage all around. Yet, as the return of the first theme signifies, the struggle to survive does not end, and the unfailing determination of the human mind returns to rise against the brutality of war. Can the human condition triumph, or are we doomed to failure? Is the lust for battle stronger than the desire for peace? Could anything possibly match the pretentiousness of this description? Find out on the next episode of '24'.
+    </dd>
+    </dl>
+
+    <!-- Remix -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Remix</dt>
+      <dd class="ml0">Ken "I played your mom's violin last night" Schwartz
+      <dd class="ml0">Jason "My last name sounds like a fruit" Pomerant</dd>
+      <dd class="ml0">Matt "I'm the only person in this group who doesn't have a Z in their name so I have to compensate by using 9 computers at once" Rich</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/remix.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        Music has existed for years. No, seriously. It's been around for a loooong time. Like, forever. This piece examines three different eras of music, beginning medievally when cantors sang they're prayers. Skipping ahead a couple hundred years the listener then finds himself being romanced by a lone violinist, perhaps in 18th century Paris, or maybe Vienna? Again, trudging through time our poor, jet-lagged listener appears in the chaos of present day, engulfed by the sounds of a modern hip-hop culture. After his interlude in the present our listener again is swept away by the sands of time, but before him now is not a musical wonderland, but a raging battle, the battle for the supreme mastery of all music. How will it end? Will one era win-out? Can they reach a compromise? Or, because of this epic conflict, will the world just explode? We have no idea. It depends on how long Max can last.
+      </dd>
+    </dl>
+
+    <!-- On The Floor -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">On The Floor</dt>
+      <dd class="ml0">by Scott Smallwood</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/onthefloor.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        You will notice when you walk into a casino that the machines are all tuned to the same key: a c-major chord. This chord floats around the space, in and out of every crevice, constantly arppeggiating, humming, droning, twittering echoing, sometimes incorporating snippets of melody. This happy drone soothes the nervous customers as they slowly drop their money into the machines. They create a sea of c-major, each and every one of them, pressing buttons on the machines, credit after credit, all day and all night.
+      </dd>
+    </dl>
+
+    <!-- Non-Specific Gamelan Taiko Fusion -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Non-Specific Gamelan Taiko Fusion</dt>
+      <dd class="ml0">by Perry Cook and Ge Wang</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/non-specific.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This piece is an experiment in human controlled, but machine synchronized percussion ensemble performance. Various percussive sounds are temporally positioned by PLOrk members, and the piece gradually transitions from tuned bell timbres to drums as the texture and density grows.
+      </dd>
+    </dl>
+
+    <!-- Thunderbird Suite in Eb Minor -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Thunderbird Suite in Eb Minor</dt>
+      <dd class="ml0">by Theo Beers, Janet Kim, and Bixiao Zhao</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/thunderbird.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        Undergraduate Composition major Janet Kim was born during a violent storm, and the terrifying sounds of that day have left her with permanent emotional scarring. This piece, an outlet for her psychosis, reflects Janet's ongoing struggle to conquer her debilitating fear of rain and thunder. Her innocent spirit is represented by the chirping of birds, and a dark, brooding bassline symbolizes the evil storm that wishes to fill her heart with terror. Will Janet overcome the forces of darkness trying to burrow their way into her soul? Where did Brian learn to play the air-turntables? Can Theo last 5 minutes without breaking anything? In all likelihood, none of these questions will be answered (with the possible exception of Theo exploding something -- that might actually happen).
+      </dd>
+    </dl>
+
+    <!-- The Prophecy of PLOrk: Battle of the Chosen -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">The Prophecy of PLOrk: Battle of the Chosen</dt>
+      <dd class="ml0">Zach "ree-tar-DAHN-doe" Marr on MaxMandolin, Moog, and Munger voice synth
+      <dd class="ml0">Anna "CelLO coNtRoL FreAK" Wittstruck on PLOrkified cello and Scrub voice synth</dd>
+      <dd class="ml0">Jason "dRuM MaSta" Yang on ChUck drum machine and soundscape</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/prophecy.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        A musical dialogue between Frodo Baggins and Harry Potter, this piece explores the similarities and subtle distinctions between formulaic, mainstream epics. Incorporating themes from Harry Potter and Lord of the Rings (both with soundtracks conveniently accessible on iTunes), this PLOrk journey travels from the safe havens of Hogwarts to the fires of Mordor. As to which short, curly-haired, chosen, and heavily armed protagonist will triumph, let your ear decide.
+      </dd>
+    </dl>
+
+    <!-- Cauchemar en PLOrque Mineure (or Space Ghost Does Paris) -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">Cauchemar en PLOrque Mineure (or Space Ghost Does Paris)</dt>
+      <dd class="ml0">by R.W. Enoch de Labière and William Rounds de Tescassée</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/spaceghost.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This is a multi-part work that combines abstract and traditional musical ideas with theatrical parody. Based very loosely on 'Space Ghost,' this piece opens on a nightmarish walk through a haunted mansion and later shifts to outer space, as a series of unfortunate events unfold on a commercial space flight. An out-of-this-world musical performance ensues.
+      </dd>
+    </dl>
+
+    <!-- The PLOrk Tree -->
+    <dl class="lh-title f4 pa4 mt0">
+      <dt class="f3 b">The PLOrk Tree</dt>
+      <dd class="ml0">by Dan Trueman</dd>
+      <br>
+      <div class="audio-player">
+        <audio controls>
+            <source src="../mp3s/jan06/plorktree.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <br>
+      <dd class="ml3 i">
+        This piece is a quasi-improvisation based on a network tree. Locked to a common pulse, the plork members control a group texture by inheriting information from a network neighbor, and then making slight modifications to that information, which includes pitches, timbres, and text messages, which are then all sent on to another network neighbor, eventually feeding back through the tree. Ripples of data are sent through the network by the conductor, who defines the basic structure of the texture, but only has marginal control, given the subversive nature of most plorkers.
+      </dd>
+    </dl>
+
+    <div id="site-footer"></div>
+
+  </body>
+</html>
